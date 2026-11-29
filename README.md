@@ -34,7 +34,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yeaminhossainfuhad-cloud/-Student_Management_App-React.git
+https://github.com/yeaminhossainfuhad-cloud/Student_Management_App-React.git
 ```
 
 ### 2. Navigate to the Project Folder
