@@ -40,7 +40,7 @@ https://github.com/yeaminhossainfuhad-cloud/Student_Management_App-React.git
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd -Student_Management_App-React
+cd Student_Management_App-React
 ```
 
 ### 3. Install Dependencies
